@@ -1,5 +1,6 @@
-# Welcome to the Computer Vision:recognize hand posture wiki
-## Use mediapipe and openCV to recognize hand postures and also can use it to open a picture.
+# Welcome to the Computer Vision:recognize hand postures wiki
+## Use mediapipe and openCV to recognize hand postures.
+## And also you can use index finger to open a picture.
 
 
 <img src="https://github.com/user-attachments/assets/baf5a95b-6994-4be3-b2e5-49c292914466" width="700" height="300">
